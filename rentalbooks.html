@@ -3,7 +3,8 @@
 <head>
     <meta charset='UTF-8'>
     <meta name='viewport' content='width=device-width, initial-scale=1.0'>
-    <title>貸出書籍</title>
+    <meta name='robots' content='noindex'>
+    <title>貸出書籍_PDF</title>
     <style>
         * {
             margin: 0;
@@ -30,10 +31,17 @@
         .header input {
             color: black;
             opacity: 1;
-            width: 300px;
+            width: 150px;
             padding: 2px 5px;
             border-radius: 5px;
-            margin-left: 10px;
+        }
+        .alert {
+            font-weight: bold;
+            color: yellow;
+            padding: 0 10px;
+        }
+        .update {
+            padding: 0 10px;
         }
         .container {
             width: 95%;
@@ -115,48 +123,18 @@
 </head>
 <body>
     <div class='header'>
+        <div class="alert">
+            ★口外厳禁★
+        </div>
         <div class='search'>
             <input type='text' id='search' placeholder='検索'>
         </div>
+        <div class="update">
+            最終更新：2026/12/13
+        </div>
     </div>
     <div class='container'>
-        <div class='item new'>
-<div class='type'>★新★ビジネス</div>
-<a href='https://www.amazon.co.jp/dp/4022516003' target='_blank'>
-<img src='https://m.media-amazon.com/images/I/81-v7Q4UarL._AC_UL320_.jpg'>
-</a>
-<div class='infos'>
-<div class='stars'>★★★★☆</div>
-<div class='release'>（2019/03/07）</div>
-</div>
-<div class='title'>まんがでわかる 頭に来てもアホとは戦うな！</div>
-<div class='comment'>難度：文字中<br>著者：田村耕太郎<br>【紹介文（AI生成）】<br>「アホ」との無駄な戦いは時間の無駄！論理的思考と戦略で賢く立ち回る方法を、ビジネスシーンを舞台にわかりやすく解説。怒りを冷静に変え、成果につなげるヒント満載のビジネス漫画。</div>
-</div>
-<div class='item new'>
-<div class='type'>★新★ビジネス</div>
-<a href='https://www.amazon.co.jp/dp/4575316652' target='_blank'>
-<img src='https://m.media-amazon.com/images/I/81gAGAcMaoL._AC_UL320_.jpg'>
-</a>
-<div class='infos'>
-<div class='stars'>★★★★☆</div>
-<div class='release'>（2021/10/21）</div>
-</div>
-<div class='title'>まんがでわかる ハーバード流交渉術【四つの原則篇】</div>
-<div class='comment'>難度：文字多<br>著者：ロジャー・フィッシャー<br>【紹介文（AI生成）】<br>交渉は戦略だ！ハーバード流交渉術を漫画でわかりやすく解説。感情論に左右されず、Win-Winを目指すための4原則を、ストーリー形式で学べます。ビジネスから日常まで役立つ交渉術を身につけよう！</div>
-</div>
-<div class='item'>
-<div class='type'>社会教養</div>
-<a href='https://www.amazon.co.jp/dp/4866809132' target='_blank'>
-<img src='https://m.media-amazon.com/images/I/91HCho8pkfL._AC_UL320_.jpg'>
-</a>
-<div class='infos'>
-<div class='stars'>★★★★☆</div>
-<div class='release'>（2020/12/09）</div>
-</div>
-<div class='title'>漫画 交通誘導員ヨレヨレ日記</div>
-<div class='comment'>難度：文字少<br>著者：柏耕一<br>【紹介文（AI生成）】<br>交通誘導員バイトに身を投じたヨレヨレ男の悲喜こもごも。炎天下、雨の日も、今日も街角で安全を守る！笑いと涙、そしてちょっぴり社会が見える、新感覚お仕事漫画！</div>
-</div>
-<div class='item'>
+        <div class='item'>
 <div class='type'>デザイン</div>
 <a href='https://www.amazon.co.jp/dp/4062577399/' target='_blank'>
 <img src='https://m.media-amazon.com/images/I/51Clm15S90L._AC_UL320_.jpg'>
@@ -179,6 +157,18 @@
 </div>
 <div class='title'>マンガでぐっすり! スタンフォード式最高の睡眠</div>
 <div class='comment'>難度：文字多<br>著者：西野精治<br>【紹介文（AI生成）】<br>スタンフォード式睡眠をマンガで解説！寝つき、睡眠の質、目覚め…あなたの眠りの悩みを解決。科学的根拠に基づいた最高の睡眠法で、毎日を元気に！</div>
+</div>
+<div class='item'>
+<div class='type'>思考法</div>
+<a href='https://www.amazon.co.jp/dp/4053049024' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/71fIkcg7BaL._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2019/03/19）</div>
+</div>
+<div class='title'>5分で論理的思考ドリル ちょっとやさしめ</div>
+<div class='comment'>難度：文字少<br>著者：ソニー・グローバル・エデュケーション<br>【紹介文（AI生成）】<br>1回たった5分！スキマ時間で楽しく論理的思考力が身につくドリル。少しやさしめの難易度だから、初心者や子どもでも無理なく脳トレが楽しめます。思考力を鍛えたい方に最適！</div>
 </div>
 <div class='item'>
 <div class='type'>思考法</div>
@@ -229,7 +219,7 @@
 <div class='comment'>難度：文字少<br>著者：田村 大<br>【紹介文（AI生成）】<br>デザイン思考を分かりやすく解説！主人公が様々な困難に立ち向かいながら、課題解決のヒントを掴んでいく物語。ビジネス初心者にもおすすめ！</div>
 </div>
 <div class='item'>
-<div class='type'>ビジネス</div>
+<div class='type'>思考法</div>
 <a href='https://www.amazon.co.jp/dp/4492045600' target='_blank'>
 <img src='https://m.media-amazon.com/images/I/71LIdLtQH8L._AC_UL320_.jpg'>
 </a>
@@ -241,7 +231,43 @@
 <div class='comment'>難度：文字少<br>著者：かんべみのり<br>【紹介文（AI生成）】<br>日本最大のビジネススクールで教えるMBAの超基本を、マンガでわかりやすく解説！ビジネス知識ゼロでも、ストーリーを楽しみながら経営の基礎が身につきます。</div>
 </div>
 <div class='item'>
-<div class='type'>ビジネス</div>
+<div class='type'>思考法</div>
+<a href='https://www.amazon.co.jp/dp/4797383666' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/81OQl0bYStL._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2016/02/27）</div>
+</div>
+<div class='title'>マンガでわかる！入社1年目からのロジカルシンキングの基本</div>
+<div class='comment'>難度：文字中<br>著者：かんべみのり<br>【紹介文（AI生成）】<br>マンガで楽しくロジカルシンキングの基本が学べる！「構造化」「MECE」「ピラミッドストライプ」など、仕事の効率を劇的に上げるスキルを分かりやすく解説。入社1年目や若手ビジネスパーソンに必読の一冊です！</div>
+</div>
+<div class='item'>
+<div class='type'>思考法</div>
+<a href='https://www.amazon.co.jp/dp/4820718959' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/51hrMnf74yL._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2014/03/20）</div>
+</div>
+<div class='title'>マンガでやさしくわかる 問題解決</div>
+<div class='comment'>難度：文字中<br>著者：河瀬誠<br>【紹介文（AI生成）】<br>マンガで楽しく問題解決の基本が学べる入門書！トラブル続出のカフェを舞台に、ダメダメ店長が「なぜ？」を深掘りして根本原因を見つけ出し、最強の解決策を導き出すストーリー。ビジネスにも日常にも即効性あり！</div>
+</div>
+<div class='item'>
+<div class='type'>思考法</div>
+<a href='https://www.amazon.co.jp/dp/4801302092' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/71KdIQoAbNL._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2017/04/27）</div>
+</div>
+<div class='title'>論理的思考力を鍛える33の思考実験</div>
+<div class='comment'>難度：文字多<br>著者：北村良子<br>【紹介文（AI生成）】<br>名だたる思考実験を通して、あなたの論理的思考力と知的好奇心を刺激する一冊。日常の常識を覆す謎やパラドックスに挑み、複雑な問題を解きほぐす「本当の考える力」を楽しく鍛えよう！</div>
+</div>
+<div class='item'>
+<div class='type'>人事</div>
 <a href='https://www.amazon.co.jp/dp/4820719416' target='_blank'>
 <img src='https://m.media-amazon.com/images/I/71BAjjZuCsL._AC_UL320_.jpg'>
 </a>
@@ -250,7 +276,91 @@
 <div class='release'>（2016/02/26）</div>
 </div>
 <div class='title'>マンガでやさしくわかる 人事の仕事</div>
-<div class='comment'>難度：文字多<br>著者：株式会社トライアンフ<br>【紹介文（AI生成）】<br>人事の仕事がゼロからわかる！採用、育成、評価、労務…社員を活かす人事の役割を、漫画で楽しく解説。人事担当者はもちろん、組織を良くしたい全ての人にオススメ！<br>【追記】<br>小さな企業の人事業務のため実務と少し違います。</div>
+<div class='comment'>難度：文字多<br>著者：株式会社トライアンフ<br>【紹介文（AI生成）】<br>人事の仕事がゼロからわかる！採用、育成、評価、労務…社員を活かす人事の役割を、漫画で楽しく解説。人事担当者はもちろん、組織を良くしたい全ての人にオススメ！</div>
+</div>
+<div class='item'>
+<div class='type'>人事</div>
+<a href='https://www.amazon.co.jp/dp/4575315478' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/81V+1nalGSL._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2020/04/30）</div>
+</div>
+<div class='title'>マンガで解決！ パワーハラスメント</div>
+<div class='comment'>難度：文字中<br>著者：弁護士ドットコム<br>【紹介文（AI生成）】<br>職場で悩むあなたへ。増加するパワハラの実態と対策を、マンガで分かりやすく解説！法律や相談先も網羅し、明日からの対処法がすっきりわかる一冊です。</div>
+</div>
+<div class='item'>
+<div class='type'>人事</div>
+<a href='https://www.amazon.co.jp/dp/4575315567' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/81qKztfoEeL._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2020/07/01）</div>
+</div>
+<div class='title'>マンガで解決！ セクシャルハラスメント</div>
+<div class='comment'>難度：文字中<br>著者：弁護士ドットコム<br>【紹介文（AI生成）】<br>職場のセクハラ問題をやさしく解説！マンガ形式で具体的な事例と正しい対処法が楽しく学べます。知らずに加害者にならないための必読書。管理職から新入社員まで、すべてのビジネスパーソンにおすすめの一冊です！</div>
+</div>
+<div class='item'>
+<div class='type'>人事</div>
+<a href='https://www.amazon.co.jp/dp/4575316148' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/71WRS8coveL._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★★</div>
+<div class='release'>（2021/03/17）</div>
+</div>
+<div class='title'>マンガで解決！ ブラック企業</div>
+<div class='comment'>難度：文字中<br>著者：弁護士ドットコム<br>【紹介文（AI生成）】<br>「うちの会社、もしかしてブラック？」残業地獄にパワハラ、モラハラ…悪質な手口をマンガで痛快に解決！知るだけで身を守れる、働くあなた必読のサバイバル自己防衛コミック！ </div>
+</div>
+<div class='item'>
+<div class='type'>人事</div>
+<a href='https://www.amazon.co.jp/dp/4575314773' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/81ilJCB2s5L._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2019/07/20）</div>
+</div>
+<div class='title'>マンガでわかる モンスター社員の取扱説明書</div>
+<div class='comment'>難度：文字中<br>著者：杉山崇<br>【紹介文（AI生成）】<br>困ったモンスター社員に悩むすべての管理職へ！問題行動の心理と具体的な対処法をマンガでわかりやすく解説。現場で使える実践的なコミュニケーション術が満載です！</div>
+</div>
+<div class='item'>
+<div class='type'>人事</div>
+<a href='https://www.amazon.co.jp/dp/4093887756' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/71zr9Q73JXL._AC_UY320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2020/11/26）</div>
+</div>
+<div class='title'>マンガでわかる キミの生涯年収を守る！労働契約の方法</div>
+<div class='comment'>難度：文字中<br>著者：萩原京二<br>【紹介文（AI生成）】<br>ブラック企業から身を守れ！労働契約の基本とトラブル回避術をマンガで楽しく解説。知らなきゃ損するお金と働き方の知識が身につき、あなたの生涯年収を守り抜く必読の1冊です！</div>
+</div>
+<div class='item'>
+<div class='type'>人事</div>
+<a href='https://www.amazon.co.jp/dp/4262174743' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/913anGlQiuL._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2019/07/05）</div>
+</div>
+<div class='title'>マンガでわかる 成功する転職</div>
+<div class='comment'>難度：文字多<br>著者：森本千賀子<br>【紹介文（AI生成）】<br>マンガで楽しく成功する転職のコツが分かる！失敗しない企業選びや面接対策、年収アップの秘訣をストーリー仕立てで徹底解説。初めての転職やキャリア迷子に必見の一冊です！</div>
+</div>
+<div class='item'>
+<div class='type'>人事</div>
+<a href='https://www.amazon.co.jp/dp/4478112436' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/913anGlQiuL._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2021/07/07）</div>
+</div>
+<div class='title'>マンガ  転職の思考法</div>
+<div class='comment'>難度：文字多<br>著者：北野唯我<br>【紹介文（AI生成）】<br>「今の会社にいて大丈夫？」将来の不安を消し去る話題作のマンガ版！人生100年時代を生き抜くための普遍的な「転職の思考法」をストーリー仕立てで分かりやすく解説。自分の市場価値を高めたいビジネスパーソン必読の一冊！</div>
 </div>
 <div class='item'>
 <div class='type'>ビジネス</div>
@@ -302,6 +412,30 @@
 </div>
 <div class='item'>
 <div class='type'>ビジネス</div>
+<a href='https://www.amazon.co.jp/dp/4820718940' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/81JptiEfx4L._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2014/03/19）</div>
+</div>
+<div class='title'>マンガでやさしくわかる マーケティング</div>
+<div class='comment'>難度：文字多<br>著者：安田 貴志<br>【紹介文（AI生成）】<br>マーケティングの基本をマンガで楽しく学べる入門書！物語形式だから初心者でもスッと理解でき、ビジネスの現場ですぐに使える実践的な知識が身につきます。楽しくマーケティングの本質をマスターしよう！</div>
+</div>
+<div class='item'>
+<div class='type'>ビジネス</div>
+<a href='https://www.amazon.co.jp/dp/4800248108' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/71WBlqBQKJL._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2017/04/26）</div>
+</div>
+<div class='title'>マンガでわかる！ ハーバード式経営戦略</div>
+<div class='comment'>難度：文字多<br>著者：名和 高司<br>【紹介文（AI生成）】<br>難解なハーバード式経営戦略をマンガで楽しく解説！図解とストーリーで初心者でもビジネスの基礎と戦略思考がスルスル身につく、忙しい社会人にぴったりの一冊です。</div>
+</div>
+<div class='item'>
+<div class='type'>ビジネス</div>
 <a href='https://www.amazon.co.jp/dp/4800230292/' target='_blank'>
 <img src='https://m.media-amazon.com/images/I/71fIxGOEn2L._AC_UL320_.jpg'>
 </a>
@@ -326,6 +460,18 @@
 </div>
 <div class='item'>
 <div class='type'>ビジネス</div>
+<a href='https://www.amazon.co.jp/dp/4022516003' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/81-v7Q4UarL._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2019/03/07）</div>
+</div>
+<div class='title'>まんがでわかる 頭に来てもアホとは戦うな！</div>
+<div class='comment'>難度：文字中<br>著者：田村耕太郎<br>【紹介文（AI生成）】<br>「アホ」との無駄な戦いは時間の無駄！論理的思考と戦略で賢く立ち回る方法を、ビジネスシーンを舞台にわかりやすく解説。怒りを冷静に変え、成果につなげるヒント満載のビジネス漫画。</div>
+</div>
+<div class='item'>
+<div class='type'>ビジネス</div>
 <a href='https://www.amazon.co.jp/dp/447806864X/' target='_blank'>
 <img src='https://f.media-amazon.com/images/I/91VTW2r-uSL._AC_UL320_.jpg'>
 </a>
@@ -347,6 +493,42 @@
 </div>
 <div class='title'>まんがでわかる 伝え方が9割 強い言葉</div>
 <div class='comment'>難度：文字少<br>著者：佐々木 圭一<br>【紹介文（AI生成）】<br>ベストセラー「伝え方が9割」が漫画化！言葉選びで人生が変わる？最強の伝え方を、主人公と一緒に楽しく学べるビジネス漫画です。</div>
+</div>
+<div class='item'>
+<div class='type'>ビジネス</div>
+<a href='https://www.amazon.co.jp/dp/4800260558' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/81hQzt+uPbL._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2017/02/14）</div>
+</div>
+<div class='title'>マンガでわかる！ かならず伝わる説明の技術</div>
+<div class='comment'>難度：文字多<br>著者：鶴野 充茂<br>【紹介文（AI生成）】<br>仕事や日常の「うまく伝わらない」を解決！マンガで楽しく、誰でも簡単にかならず伝わる説明の技術が身につく一冊です。</div>
+</div>
+<div class='item'>
+<div class='type'>ビジネス</div>
+<a href='https://www.amazon.co.jp/dp/4820718967' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/81tiFV4AraL._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2014/03/20）</div>
+</div>
+<div class='title'>マンガでやさしくわかる プレゼン</div>
+<div class='comment'>難度：文字多<br>著者：山田 進一<br>【紹介文（AI生成）】<br>苦手なプレゼンがマンガでスルスルわかる！構成、話し方、スライド作成のコツを楽しくマスター。ビジネスパーソン必読の入門書です。</div>
+</div>
+<div class='item'>
+<div class='type'>ビジネス</div>
+<a href='https://www.amazon.co.jp/dp/4820749722' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/81+t0FnYg9L._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2016/02/17）</div>
+</div>
+<div class='title'>マンガでやさしくわかる 資料作成の基本</div>
+<div class='comment'>難度：文字多<br>著者：吉澤 準特<br>【紹介文（AI生成）】<br>マンガと図解で資料作成の基本がスッキリわかる！「伝わらない」を解消し、相手の心を動かす資料の作り方を実践的に学べる一冊です。プレゼンや企画書に自信がないビジネスパーソン必読！</div>
 </div>
 <div class='item'>
 <div class='type'>ビジネス</div>
@@ -445,6 +627,18 @@
 <div class='comment'>難度：文字中<br>著者：小倉 広<br>【紹介文（AI生成）】<br>ダメ課長が、部下との向き合い方やチーム運営を学び成長していく！共感と感動で、課長の役割とリーダーシップを優しく解説するビジネス漫画。</div>
 </div>
 <div class='item'>
+<div class='type'>ビジネス</div>
+<a href='https://www.amazon.co.jp/dp/4046018461' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/81RwxR7t2YL._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2017/03/23）</div>
+</div>
+<div class='title'>まんがでわかる 失敗学のすすめ</div>
+<div class='comment'>難度：文字中<br>著者：畑村 洋太郎<br>【紹介文（AI生成）】<br>失敗は宝の山！「失敗学」の提唱者・畑村洋太郎の名著をまんが化。失敗の原因を究明し、貴重な教訓へと変えるための思考法を分かりやすく解説。仕事や日常のミスを成長のチャンスに変えるヒントが満載の一冊です。</div>
+</div>
+<div class='item'>
 <div class='type'>自己啓発</div>
 <a href='https://www.amazon.co.jp/dp/4594084443' target='_blank'>
 <img src='https://m.media-amazon.com/images/I/811kLpJNlyL._AC_UL320_.jpg'>
@@ -455,6 +649,18 @@
 </div>
 <div class='title'>マンガでわかる チーズはどこへ消えた？</div>
 <div class='comment'>難度：文字少<br>著者：スペンサー・ジョンソン<br>【紹介文（AI生成）】<br>変化を恐れず進め！世界中で読まれる自己啓発書「チーズはどこへ消えた？」が、ついにマンガ化。迷路を舞台に、変化への対応をわかりやすく解説。新しい自分を見つけよう！</div>
+</div>
+<div class='item'>
+<div class='type'>自己啓発</div>
+<a href='https://www.amazon.co.jp/dp/4877713425' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/71-U7vcMwCL._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2016/02/27）</div>
+</div>
+<div class='title'>まんがで変わる 仕事は楽しいかね？</div>
+<div class='comment'>難度：文字中<br>著者：デイル・ドーテン<br>【紹介文（AI生成）】<br>「仕事のアイデアの出し方」を描いた大ベストセラーのまんが化！日常に退屈した主人公が、謎の老人から「毎日を面白くする人生のコツ」を学び成長していく。仕事が楽しくなるヒントが詰まった感動の一冊！</div>
 </div>
 <div class='item'>
 <div class='type'>自己啓発</div>
@@ -590,6 +796,30 @@
 </div>
 <div class='item'>
 <div class='type'>自己啓発</div>
+<a href='https://www.amazon.co.jp/dp/4837926304' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/81XpSfRO58L._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2016/03/11）</div>
+</div>
+<div class='title'>まんがで人生が変わる！ 自助論</div>
+<div class='comment'>難度：文字中<br>著者：サミュエル・スマイルズ<br>【紹介文（AI生成）】<br>世界的名著『自助論』がまんがで分かりやすく復活！困難を乗り越え、自分の人生を切り拓くための知恵と行動哲学が楽しく学べます。心に響く名言が満載の一冊です！</div>
+</div>
+<div class='item'>
+<div class='type'>自己啓発</div>
+<a href='https://www.amazon.co.jp/dp/4800274494' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/81Kh3P+8WlL._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2017/08/26）</div>
+</div>
+<div class='title'>まんがでわかる 働く君に贈る25の言葉</div>
+<div class='comment'>難度：文字中<br>著者：佐々木 常夫<br>【紹介文（AI生成）】<br>仕事の壁にぶつかったすべての人へ！偉人たちの名言が漫画で楽しく学べ、明日から働く勇気が湧き出るビジネス書の決定版です。</div>
+</div>
+<div class='item'>
+<div class='type'>自己啓発</div>
 <a href='https://www.amazon.co.jp/dp/439661585X/' target='_blank'>
 <img src='https://m.media-amazon.com/images/I/A1Vy+Rf8GOL._AC_UY218_.jpg'>
 </a>
@@ -623,6 +853,18 @@
 </div>
 <div class='title'>マンガでわかる 最高の結果を引き出す心理交渉術</div>
 <div class='comment'>難度：文字少<br>著者：DaiGo<br>【紹介文（AI生成）】<br>交渉下手なあなたも大丈夫！マンガで楽しく心理交渉術が学べる！ビジネスシーンで使えるテクニック満載。今日から交渉を有利に進め、最高の結果を掴み取ろう！</div>
+</div>
+<div class='item'>
+<div class='type'>ビジネス</div>
+<a href='https://www.amazon.co.jp/dp/4575316652' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/81gAGAcMaoL._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2021/10/21）</div>
+</div>
+<div class='title'>まんがでわかる ハーバード流交渉術【四つの原則篇】</div>
+<div class='comment'>難度：文字多<br>著者：ロジャー・フィッシャー<br>【紹介文（AI生成）】<br>交渉は戦略だ！ハーバード流交渉術を漫画でわかりやすく解説。感情論に左右されず、Win-Winを目指すための4原則を、ストーリー形式で学べます。ビジネスから日常まで役立つ交渉術を身につけよう！</div>
 </div>
 <div class='item'>
 <div class='type'>心理学</div>
@@ -745,6 +987,18 @@
 <div class='comment'>難度：文字中<br>著者：山崎 啓支<br>【紹介文（AI生成）】<br>NLPをビジネスに活かす！コミュニケーションの達人を目指せる、実践型ビジネス漫画。明日から使えるテクニック満載で、人間関係の悩みを解決！</div>
 </div>
 <div class='item'>
+<div class='type'>心理学</div>
+<a href='https://www.amazon.co.jp/dp/4065170095' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/81X8wai014L._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2019/09/26）</div>
+</div>
+<div class='title'>漫画版 人は見た目が9割</div>
+<div class='comment'>難度：文字中<br>著者：竹内 一郎<br>【紹介文（AI生成）】<br>「人は見た目が9割」をコミック化！第一印象の重要性を楽しく学べる実用書。笑顔、姿勢、しぐさなど、今日から使える実践的なコツが漫画でスルスルわかる！人間関係に悩むすべての人必見です。</div>
+</div>
+<div class='item'>
 <div class='type'>データ分析・難</div>
 <a href='https://www.amazon.co.jp/dp/4262155609' target='_blank'>
 <img src='https://m.media-amazon.com/images/I/71Q4YteOn+L._AC_UL320_.jpg'>
@@ -768,6 +1022,78 @@
 <div class='title'>マンガ 仕事で数字を使うって、こういうことです。</div>
 <div class='comment'>難度：文字中<br>著者：深沢真太郎<br>【紹介文（AI生成）】<br>数字嫌いの主人公がデータ分析の面白さに目覚める！仕事で使える分析スキルが、マンガで楽しく身につく入門書。</div>
 </div>
+<div class='item'>
+<div class='type'>教養</div>
+<a href='https://www.amazon.co.jp/dp/4866809132' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/91HCho8pkfL._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2020/12/09）</div>
+</div>
+<div class='title'>漫画 交通誘導員ヨレヨレ日記</div>
+<div class='comment'>難度：文字少<br>著者：柏耕一<br>【紹介文（AI生成）】<br>交通誘導員バイトに身を投じたヨレヨレ男の悲喜こもごも。炎天下、雨の日も、今日も街角で安全を守る！笑いと涙、そしてちょっぴり社会が見える、新感覚お仕事漫画！</div>
+</div>
+<div class='item'>
+<div class='type'>教養</div>
+<a href='https://www.amazon.co.jp/dp/402331689X' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/91DsE8SyHZL._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2018/03/20）</div>
+</div>
+<div class='title'>コミック版 世界のエリートはなぜ「この基本」を大切にするのか？</div>
+<div class='comment'>難度：文字中<br>著者：戸塚 隆将<br>【紹介文（AI生成）】<br>一流たちが大切にする「あたり前の基本」とは？コミック版でサクッと学べる、仕事と人生の黄金律。</div>
+</div>
+<div class='item'>
+<div class='type'>教養</div>
+<a href='https://www.amazon.co.jp/dp/4800259886' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/61VPZ56GF8L._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★☆☆</div>
+<div class='release'>（2017/02/10）</div>
+</div>
+<div class='title'>マンガでわかる！ お金の基本 人生を変える8つの授業</div>
+<div class='comment'>難度：文字少<br>著者：出口 治明<br>【紹介文（AI生成）】<br>マンガで楽しくお金の基本が学べる！貯蓄、投資、税金など、人生を豊かにする8つの授業を分かりやすく解説。お金の不安を解消し、一生モノの知識が身につく初心者必読の一冊です。</div>
+</div>
+<div class='item'>
+<div class='type'>教養</div>
+<a href='https://www.amazon.co.jp/dp/4799323954' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/91Gl+8X-MOL._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2018/12/13）</div>
+</div>
+<div class='title'>マンガでわかる 「学力」の経済学</div>
+<div class='comment'>難度：文字中<br>著者：中室 牧子<br>【紹介文（AI生成）】<br>教育の常識をデータで覆し話題となったベストセラーをマンガ化！「褒め方のコツ」や「ゲームと学力」など、子育ての疑問に経済学の科学的根拠でお答えします。</div>
+</div>
+<div class='item'>
+<div class='type'>教養</div>
+<a href='https://www.amazon.co.jp/dp/429901880X' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/81qV0EDnDnL._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2022/01/27）</div>
+</div>
+<div class='title'>マンガでわかる！ マルクス「資本論」に脱成長のヒントを学ぶ</div>
+<div class='comment'>難度：文字多<br>著者：斎藤 幸平<br>【紹介文（AI生成）】<br>マンガでスッキリ読める『資本論』！無限の成長を求める現代社会の限界に対し、マルクスの視点から「脱成長」という持続可能な未来へのヒントを分かりやすく解説します。</div>
+</div>
+<div class='item'>
+<div class='type'>教養</div>
+<a href='https://www.amazon.co.jp/dp/4800240808' target='_blank'>
+<img src='https://m.media-amazon.com/images/I/71sFJYs3D+L._AC_UL320_.jpg'>
+</a>
+<div class='infos'>
+<div class='stars'>★★★★☆</div>
+<div class='release'>（2015/06/12）</div>
+</div>
+<div class='title'>まんがでわかる ピケティの「21世紀の資本」</div>
+<div class='comment'>難度：文字中<br>著者：山形 浩生<br>【紹介文（AI生成）】<br>世界的な大ベストセラー『21世紀の資本』がマンガでわかる！格差社会の真実と対策を、初心者にもわかりやすく楽しく解説。お金と社会の仕組みがスッキリ学べる一冊です。</div>
+</div>
 
     </div>
     <script type='text/javascript'>
@@ -786,5 +1112,3 @@
         });
     </script>
 </body>
-
-</html>
